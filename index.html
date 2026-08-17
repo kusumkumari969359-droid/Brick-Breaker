@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Brick Breaker</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hud">
+      <div class="stat">Score<br /><span id="score">0</span></div>
+      <div class="stat">Level<br /><span id="level">1</span></div>
+      <div class="stat">Lives<br /><span id="lives">3</span></div>
+      <button id="pauseBtn" class="icon-btn">⏸</button>
+    </header>
+
+    <div class="canvas-holder">
+      <canvas id="game"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h1>Brick Breaker</h1>
+        <p>Move the paddle with your mouse, arrow keys, or by dragging on mobile.</p>
+        <button id="startBtn">Tap / Click to Start</button>
+      </div>
+
+      <div id="gameOverOverlay" class="overlay hidden">
+        <h1 id="gameOverTitle">Game Over</h1>
+        <p id="finalScore">Score: 0</p>
+        <button id="restartBtn">Play Again</button>
+      </div>
+    </div>
+
+    <p class="hint">Desktop: ← → arrow keys or mouse. Mobile: drag your finger left/right on the screen.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
